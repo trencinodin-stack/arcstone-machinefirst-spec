@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/trencinodin-stack/arcstone-machinefirst-spec/schema/machinefirst.schema.json",
+  "$id": "https://raw.githubusercontent.com/trencinodin-stack/arcstone-machinefirst-spec/main/schemas/machinefirst-v0.1.2.schema.json",
   "title": "MACHINEFIRST Epistemic Evidence Map (v0.1.2)",
   "type": "object",
   "required": [

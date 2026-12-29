@@ -72,7 +72,7 @@ normative_artifacts:
     path: "schemas/machinefirst-v0.1.2.schema.json"
     kind: "specification"
     hash_algorithm: "sha256"
-    digest: "2dd1bee2c7497e99c22dc9195f8681695cc23406da9ca2902c798b3e6be92e49"
+    digest: "b1c9ced01afacac7a12fdd9267eb2db1ea3e68386145c435791352022ed0013f"
     claimed_level: "stated"
     toolchain: "JSON Schema Draft 2020-12"
     toolchain_image_digest: "sha256:8f9c2d4e6a1b3c5d7e9f0a2b4c6d8e0f1a3b5c7d9e1f3a5b7c9d1e3f5a7b9c1d"

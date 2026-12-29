@@ -1,7 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/trencinodin-stack/arcstone-machinefirst-spec/schema/machinefirst.schema.json",
-  "title": "MACHINEFIRST Epistemic Evidence Map (v0.1.2)",
+  "title": "MACHINEFIRST Epistemic Evidence Map (v0.1.2) [DEPRECATED]",
+  "$comment": "Deprecated under docs(v3.11); use schemas/machinefirst-v0.1.2.schema.json.",
   "type": "object",
   "required": [
     "machinefirst_version",
