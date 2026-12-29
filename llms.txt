@@ -14,4 +14,3 @@
 - [schemas/machinefirst-v0.1.1.schema.json](schemas/machinefirst-v0.1.1.schema.json): Legacy v0.1.1 JSON Schema (Draft 2020-12).
 - [schemas/machinefirst-receipt-v0.1.schema.json](schemas/machinefirst-receipt-v0.1.schema.json): JSON Schema (Draft 2020-12) for independent auditor execution receipts.
 - [examples/python-ml-eval/MACHINEFIRST.md](examples/python-ml-eval/MACHINEFIRST.md): Domain-agnostic ML benchmark example passing --strict validation.
-- [schema/machinefirst.schema.json](schema/machinefirst.schema.json): Deprecated duplicate of schemas/machinefirst-v0.1.2.schema.json (scheduled for deprecation on next cut; validator/ shim is parity-only).

@@ -97,6 +97,6 @@ python -m unittest discover -s tests -v
 Dual-licensed under either **MIT** ([LICENSE-MIT](LICENSE-MIT)) or **Apache-2.0** ([LICENSE-APACHE](LICENSE-APACHE)), at your option.
 
 ## v3.11 Schema & Validator Notes
-- **Schema Deprecation:** `schema/machinefirst.schema.json` duplicates the `$id` of `schemas/machinefirst-v0.1.2.schema.json` and is deprecated for the next cut (keep `v0.1.1` as legacy reference).
+- **Schema Retirement:** `schema/machinefirst.schema.json` has been retired in favor of `schemas/machinefirst-v0.1.2.schema.json` (keep `schemas/machinefirst-v0.1.1.schema.json` as legacy reference).
 - **Canonical Validator vs. Shim:** Root `validate_machinefirst.py` is canonical; `validator/` shim only checks `--mirror-path` parity and `v0.1.2` normalization (no sha256, casing, or receipt checks).
 - **Parser & Strict Caveats:** `parse_strict_yaml` is a strict subset, and CLI `--strict` is stricter than JSON Schema on nullable refs and template placeholders.
