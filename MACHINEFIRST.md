@@ -31,7 +31,7 @@ subject:
 contract_binding:
   contract_excluded_from_subject: true
   subject_revision_is_ancestor_of_contract_commit: true
-  allowed_delta_paths: ["MACHINEFIRST.md", "machinefirst.txt", "MACHINEFIRST.sha256", "LICENSE-MIT", "LICENSE-APACHE", "llms.txt", "AGENTS.md", "SECURITY.md", "SPECIFICATION.md", "README.md", "validate_machinefirst.py", "validator/__init__.py", "validator/validate_machinefirst.py", "schemas/machinefirst-receipt-v0.1.schema.json", "schemas/machinefirst-v0.1.2.schema.json", "schema/machinefirst.schema.json", "tests/test_conformance.py", "tests/test_genesis_cap.py", "tests/fixtures/genesis_vectors.json", "examples/python-ml-eval/MACHINEFIRST.md", ".github/workflows/lint.yml"]
+  allowed_delta_paths: ["MACHINEFIRST.md", "machinefirst.txt", "MACHINEFIRST.sha256", "LICENSE-MIT", "LICENSE-APACHE", "llms.txt", "AGENTS.md", "SECURITY.md", "SPECIFICATION.md", "README.md", "validate_machinefirst.py", "validator/__init__.py", "validator/validate_machinefirst.py", "schemas/machinefirst-receipt-v0.1.schema.json", "schemas/machinefirst-v0.1.2.schema.json", "tests/test_conformance.py", "tests/test_genesis_cap.py", "tests/fixtures/genesis_vectors.json", "examples/python-ml-eval/MACHINEFIRST.md", ".github/workflows/lint.yml"]
   contract_digest_published_in: "repository_commit_history"
   mirror_rule: "web /machinefirst.txt must be byte-identical UTF-8 to repository MACHINEFIRST.md at contract commit / HEAD"
 persistent_ids:
